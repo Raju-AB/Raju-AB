@@ -173,19 +173,7 @@ Here are some ideas to get you started:
 
 ---
 
-# 🏆 GitHub Trophies & Achievements
 
-<div align="center">
-
-<img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="100"/>
-<img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="100"/>
-<img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="100"/>
-
-<br><br>
-
-<b>YOLO</b> • <b>Pull Shark</b> • <b>Quickdraw</b>
-
-</div>
 
 ---
 
