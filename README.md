@@ -6,7 +6,7 @@
 
 Building practical applications with Java, Spring Boot and SQL.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9b8cff?style=for-the-badge)](https://raju-ab.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9b8cff?style=for-the-badge)](https://raju-portfolio-rajuabailpattar-2410.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Raju--AB-181717?style=for-the-badge&logo=github)](https://github.com/Raju-AB)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/raju-a-bailpattar/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:raju.a.bailpattar143@gmail.com)
@@ -75,6 +75,6 @@ Worked with Java, Spring Boot, REST APIs, JPA/Hibernate, SQL, Spring Security, P
 
 **Thanks for visiting!**
 
-[Portfolio](https://raju-ab.vercel.app) · [GitHub](https://github.com/Raju-AB) · [LinkedIn](https://www.linkedin.com/in/raju-a-bailpattar/) · [Email](mailto:raju.a.bailpattar143@gmail.com)
+[Portfolio](https://raju-portfolio-rajuabailpattar-2410.vercel.app) · [GitHub](https://github.com/Raju-AB) · [LinkedIn](https://www.linkedin.com/in/raju-a-bailpattar/) · [Email](mailto:raju.a.bailpattar143@gmail.com)
 
 </div>
