@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-label="Thanks for visiting">
+<defs><linearGradient id="g"><stop stop-color="#55e6c1"/><stop offset=".5" stop-color="#9a91ff"/><stop offset="1" stop-color="#e38cf4"/></linearGradient></defs>
+<rect width="1000" height="110" rx="18" fill="#111629"/>
+<path d="M0 88 Q125 55 250 88 T500 88 T750 88 T1000 88 V110 H0Z" fill="#8c7bff" opacity=".15"><animate attributeName="opacity" values=".1;.3;.1" dur="5s" repeatCount="indefinite"/></path>
+<text x="500" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="25" fill="url(#g)">Thanks for visiting!</text>
+<text x="500" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#c5cbe0">Let's build something meaningful together.</text>
+<rect y="106" width="1000" height="4" fill="url(#g)"><animate attributeName="opacity" values=".4;1;.4" dur="4s" repeatCount="indefinite"/></rect></svg>
