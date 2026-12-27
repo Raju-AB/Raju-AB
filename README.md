@@ -75,6 +75,6 @@ Government Engineering College, Nargund · 2026 · CGPA 7.6
 
 [GitHub](https://github.com/Raju-AB) · [LinkedIn](https://www.linkedin.com/in/raju-a-bailpattar/) · [Email](mailto:raju.a.bailpattar143@gmail.com)
 
-Thanks for visiting my profile!
+<img src="./profile/footer.svg" width="100%" alt="Thanks for visiting!" />
 
 </div>
