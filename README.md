@@ -4,12 +4,11 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8E9AFF?style=for-the-badge&logo=vercel&logoColor=white)](https://raju-portfolio-rajuabailpattar-2410.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raju-a-bailpattar/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raju.a.bailpattar143@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Raju-AB/)
-[![Instagram](https://img.shields.io/badge/Instagram-Connect-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/raju_bailpattar.__.18/)
-[![Naukri](https://img.shields.io/badge/Naukri-Profile-4A76A8?style=for-the-badge)](https://www.naukri.com/mnjuser/profile?id=&altresid)
+[![Portfolio](./profile/portfolio.svg)](https://raju-portfolio-rajuabailpattar-2410.vercel.app)
+[![LinkedIn](./profile/linkedin.svg)](https://www.linkedin.com/in/raju-a-bailpattar/)
+[![Email](./profile/email.svg)](mailto:raju.a.bailpattar143@gmail.com)
+[![LeetCode](./profile/leetcode.svg)](https://leetcode.com/u/Raju-AB/)
+[![Instagram](./profile/instagram.svg)](https://www.instagram.com/raju_bailpattar.__.18/)
 
 </div>
 
@@ -64,10 +63,12 @@ Government Engineering College, Nargund · 2026 · CGPA 7.6
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raju-AB&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raju-AB&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Raju-AB&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Raju-AB&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=Raju-AB&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<a href="https://github-streak-bijay-shre-stha.vercel.app/Raju-AB?theme=tokyonight">
+  <img width="90%" src="https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=Raju-AB&theme=tokyonight" alt="GitHub contribution streak" />
+</a>
 
 [![Profile views](https://komarev.com/ghpvc/?username=Raju-AB&color=8E9AFF&style=flat-square&label=Profile+Views)](https://github.com/Raju-AB)
 
