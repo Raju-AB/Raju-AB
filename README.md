@@ -34,15 +34,72 @@
   </tr>
 </table>
 
-## 🧰 Technology Stack
+## 💻 Tech Stack
 
 <div align="center">
 
-<img src="./profile/skills.svg" width="100%" alt="Java, SQL, Spring Boot, Spring Security, REST APIs, MySQL, MongoDB, HTML, CSS, JavaScript, Git and developer tools" />
+<h3>👨‍💻 Programming Languages</h3>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C (basic)" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ (basic)" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+</p>
+
+<hr/>
+
+<h3>🌐 Frontend Technologies</h3>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+<hr/>
+
+<h3>⚙️ Java Backend Technologies</h3>
+<p>
+  <img src="https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Framework" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+</p>
+
+<hr/>
+
+<h3>🗄️ Database</h3>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+
+<hr/>
+
+<h3>🧠 Core Concepts</h3>
+<p>
+  <img src="https://img.shields.io/badge/OOP-6D5BD0?style=for-the-badge" alt="Object-Oriented Programming" />
+  <img src="https://img.shields.io/badge/DSA-2563EB?style=for-the-badge" alt="Data Structures and Algorithms" />
+  <img src="https://img.shields.io/badge/DBMS-0F766E?style=for-the-badge" alt="DBMS" />
+  <img src="https://img.shields.io/badge/Exception_Handling-B45309?style=for-the-badge" alt="Exception Handling" />
+  <img src="https://img.shields.io/badge/Multithreading-7C3AED?style=for-the-badge" alt="Multithreading" />
+</p>
+
+<hr/>
+
+<h3>🛠️ Tools &amp; IDEs</h3>
+<p>
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
+  <img src="https://img.shields.io/badge/Eclipse_IDE-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse IDE" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Apache Maven" />
+</p>
 
 </div>
-
-**Core concepts:** Object-Oriented Programming · Data Structures & Algorithms · DBMS · SQL · Exception Handling · Multithreading
 
 ## 🚀 Featured Projects
 
