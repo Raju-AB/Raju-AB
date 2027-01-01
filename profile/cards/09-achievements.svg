@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="225" viewBox="0 0 1100 225" role="img" aria-label="Raju's engineering focus areas">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10172D"/><stop offset="1" stop-color="#1E2141"/></linearGradient><linearGradient id="x"><stop stop-color="#54E6C4"/><stop offset="1" stop-color="#A18FFF"/></linearGradient></defs>
+<rect width="1100" height="225" rx="20" fill="url(#bg)" stroke="#596A92" stroke-opacity=".5"/>
+<text x="36" y="43" fill="url(#x)" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800">WHAT I FOCUS ON</text>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <g transform="translate(36 72)"><rect width="245" height="112" rx="13" fill="#202A45"/><text x="20" y="34" fill="#4DE6C4" font-size="13" font-weight="800">01 / BACKEND</text><text x="20" y="64" fill="#F4F5FF" font-size="20" font-weight="700">Java &amp; Spring</text><text x="20" y="88" fill="#AAB8D6" font-size="12">Layered application design</text></g>
+ <g transform="translate(301 72)"><rect width="245" height="112" rx="13" fill="#202A45"/><text x="20" y="34" fill="#A29AFF" font-size="13" font-weight="800">02 / API DESIGN</text><text x="20" y="64" fill="#F4F5FF" font-size="20" font-weight="700">REST Services</text><text x="20" y="88" fill="#AAB8D6" font-size="12">Authentication &amp; integration</text></g>
+ <g transform="translate(566 72)"><rect width="245" height="112" rx="13" fill="#202A45"/><text x="20" y="34" fill="#E88CD8" font-size="13" font-weight="800">03 / DATA</text><text x="20" y="64" fill="#F4F5FF" font-size="20" font-weight="700">SQL &amp; JPA</text><text x="20" y="88" fill="#AAB8D6" font-size="12">Persistence &amp; queries</text></g>
+ <g transform="translate(831 72)"><rect width="233" height="112" rx="13" fill="#202A45"/><text x="20" y="34" fill="#F2C879" font-size="13" font-weight="800">04 / PROBLEM SOLVING</text><text x="20" y="64" fill="#F4F5FF" font-size="20" font-weight="700">DSA &amp; OOP</text><text x="20" y="88" fill="#AAB8D6" font-size="12">Strong programming basics</text></g>
+</g>
+<circle cx="1058" cy="31" r="5" fill="#54E6C4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
