@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-label="Animated technology stack orbit with Java, Spring Boot, SQL, frontend and tools">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D152A"/><stop offset="1" stop-color="#22173A"/></linearGradient><linearGradient id="n"><stop stop-color="#4DE6C4"/><stop offset=".55" stop-color="#8F96FF"/><stop offset="1" stop-color="#E68BD8"/></linearGradient></defs>
+<rect width="1100" height="430" rx="22" fill="url(#bg)" stroke="#63709B" stroke-opacity=".5"/>
+<text x="38" y="48" fill="url(#n)" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="800">TECH STACK  /  TOOLS I BUILD WITH</text>
+<text x="1060" y="47" text-anchor="end" fill="#8998B9" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">JAVA • BACKEND • FULL STACK</text>
+<g transform="translate(550 235)">
+ <circle r="150" fill="none" stroke="#7180B1" stroke-opacity=".2" stroke-dasharray="3 10"/>
+ <circle r="116" fill="none" stroke="#7481B5" stroke-opacity=".3" stroke-dasharray="4 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/></circle>
+ <ellipse rx="245" ry="105" fill="none" stroke="url(#n)" stroke-opacity=".55" stroke-width="1.5" transform="rotate(-20)"><animateTransform attributeName="transform" type="rotate" from="-20" to="340" dur="35s" repeatCount="indefinite"/></ellipse>
+ <ellipse rx="230" ry="82" fill="none" stroke="#4DE6C4" stroke-opacity=".28" transform="rotate(42)"/>
+ <circle r="78" fill="#192440" stroke="url(#n)" stroke-width="3"/>
+ <circle r="66" fill="none" stroke="#8F96FF" stroke-opacity=".4" stroke-dasharray="4 7"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/></circle>
+ <text y="-5" fill="#F5F6FF" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="800">JAVA</text>
+ <text y="22" fill="#AEBBDA" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13">CORE FOUNDATION</text>
+ <circle cx="-243" cy="0" r="7" fill="#4DE6C4"><animate attributeName="r" values="5;9;5" dur="2s" repeatCount="indefinite"/></circle>
+ <circle cx="243" cy="0" r="7" fill="#E68BD8"><animate attributeName="r" values="5;9;5" dur="2.4s" repeatCount="indefinite"/></circle>
+ <circle cx="0" cy="-105" r="6" fill="#9B9FFF"><animate attributeName="opacity" values=".2;1;.2" dur="2.1s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">
+ <g><rect x="36" y="90" width="255" height="54" rx="12" fill="#1E2B47" stroke="#4DE6C4" stroke-opacity=".5"/><circle cx="57" cy="117" r="5" fill="#4DE6C4"/><text x="74" y="122" fill="#ECF3FF">SPRING BOOT</text></g>
+ <g><rect x="36" y="160" width="255" height="54" rx="12" fill="#1E2B47" stroke="#8795FF" stroke-opacity=".5"/><circle cx="57" cy="187" r="5" fill="#8795FF"/><text x="74" y="192" fill="#ECF3FF">SPRING SECURITY</text></g>
+ <g><rect x="36" y="230" width="255" height="54" rx="12" fill="#1E2B47" stroke="#E68BD8" stroke-opacity=".5"/><circle cx="57" cy="257" r="5" fill="#E68BD8"/><text x="74" y="262" fill="#ECF3FF">REST APIs · JPA</text></g>
+ <g><rect x="36" y="300" width="255" height="54" rx="12" fill="#1E2B47" stroke="#F3C87A" stroke-opacity=".5"/><circle cx="57" cy="327" r="5" fill="#F3C87A"/><text x="74" y="332" fill="#ECF3FF">MYSQL · SQL</text></g>
+ <g><rect x="809" y="90" width="255" height="54" rx="12" fill="#1E2B47" stroke="#4DE6C4" stroke-opacity=".5"/><circle cx="830" cy="117" r="5" fill="#4DE6C4"/><text x="847" y="122" fill="#ECF3FF">HTML · CSS · JS</text></g>
+ <g><rect x="809" y="160" width="255" height="54" rx="12" fill="#1E2B47" stroke="#8795FF" stroke-opacity=".5"/><circle cx="830" cy="187" r="5" fill="#8795FF"/><text x="847" y="192" fill="#ECF3FF">HIBERNATE</text></g>
+ <g><rect x="809" y="230" width="255" height="54" rx="12" fill="#1E2B47" stroke="#E68BD8" stroke-opacity=".5"/><circle cx="830" cy="257" r="5" fill="#E68BD8"/><text x="847" y="262" fill="#ECF3FF">GIT · GITHUB</text></g>
+ <g><rect x="809" y="300" width="255" height="54" rx="12" fill="#1E2B47" stroke="#F3C87A" stroke-opacity=".5"/><circle cx="830" cy="327" r="5" fill="#F3C87A"/><text x="847" y="332" fill="#ECF3FF">POSTMAN · MAVEN</text></g>
+</g>
+</svg>
