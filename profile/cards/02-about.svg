@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" role="img" aria-label="About Raju — Java Full Stack Developer">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182D"/><stop offset="1" stop-color="#24183B"/></linearGradient><linearGradient id="a"><stop stop-color="#4DE6C4"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<rect width="1100" height="310" rx="22" fill="url(#b)" stroke="#59648A" stroke-opacity=".45"/>
+<circle cx="1020" cy="20" r="160" fill="#7764E8" opacity=".07"><animate attributeName="r" values="130;175;130" dur="7s" repeatCount="indefinite"/></circle>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="42" y="48" fill="url(#a)" font-size="23" font-weight="800">ABOUT ME  /  A QUICK INTRO</text>
+ <rect x="42" y="68" width="1015" height="1" fill="#59648A" opacity=".55"/>
+ <rect x="42" y="92" width="670" height="76" rx="15" fill="#202B49" stroke="#61709A" stroke-opacity=".6"/>
+ <path d="M72 168l-15 13 6-23" fill="#202B49"/>
+ <text x="66" y="123" fill="#A5B4FC" font-size="13" font-weight="700">RAJU  •  DEVELOPER</text>
+ <text x="66" y="148" fill="#F2F4FF" font-size="18">I build backend applications, REST APIs and database-driven solutions.</text>
+ <rect x="352" y="185" width="705" height="74" rx="15" fill="#143A38" stroke="#4DE6C4" stroke-opacity=".5"/>
+ <path d="M1020 259l17 12-7-22" fill="#143A38"/>
+ <text x="379" y="216" fill="#80EBD2" font-size="13" font-weight="700">WHAT I BRING</text>
+ <text x="379" y="241" fill="#F2F4FF" font-size="18">Strong Java foundation • Spring Boot • SQL • Problem solving</text>
+ <g transform="translate(60 205)">
+  <circle cx="0" cy="0" r="20" fill="#17223D" stroke="url(#a)" stroke-width="2"/>
+  <text x="0" y="6" text-anchor="middle" fill="#F4F4FF" font-size="16" font-weight="700">RB</text>
+ </g>
+ <g transform="translate(78 280)"><circle cx="0" cy="0" r="3" fill="#4DE6C4"/><text x="14" y="5" fill="#AAB8D6" font-size="13">B.E. AI &amp; Data Science · 2026</text><circle cx="292" cy="0" r="3" fill="#A78BFA"/><text x="306" y="5" fill="#AAB8D6" font-size="13">JSpiders Java Full Stack Internship</text></g>
+ <g transform="translate(996 48)"><circle cx="0" cy="0" r="4" fill="#4DE6C4"><animate attributeName="opacity" values="1;.15;1" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="15" cy="0" r="4" fill="#A78BFA"><animate attributeName="opacity" values=".15;1;.15" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="30" cy="0" r="4" fill="#E78BDA"><animate attributeName="opacity" values="1;.15;1" dur="1.9s" begin=".4s" repeatCount="indefinite"/></circle></g>
+</g></svg>
