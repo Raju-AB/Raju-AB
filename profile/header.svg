@@ -1,20 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Raju Bailpattar, Java Full Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340" role="img" aria-label="Raju Bailpattar — Java Full Stack Developer">
 <defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090d1b"/><stop offset=".55" stop-color="#171b39"/><stop offset="1" stop-color="#291a45"/></linearGradient>
-<linearGradient id="accent"><stop stop-color="#55e6c1"/><stop offset=".5" stop-color="#8e9aff"/><stop offset="1" stop-color="#e38cf4"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a7b1ff" stroke-opacity=".10"/></pattern>
-<clipPath id="clip"><rect width="1000" height="320" rx="18"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B18"/><stop offset=".52" stop-color="#111A35"/><stop offset="1" stop-color="#24153F"/></linearGradient>
+  <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54E6C1"/><stop offset=".52" stop-color="#8D9BFF"/><stop offset="1" stop-color="#D98CF5"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54E6C1"/><stop offset=".5" stop-color="#9295FF"/><stop offset="1" stop-color="#DF91F1"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#7665F7" stop-opacity=".32"/><stop offset="1" stop-color="#7665F7" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#AAB5FF" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <clipPath id="clip"><rect width="1100" height="340" rx="22"/></clipPath>
 </defs>
-<g clip-path="url(#clip)"><rect width="1000" height="320" fill="url(#bg)"/><rect width="1000" height="320" fill="url(#grid)"/>
-<circle cx="870" cy="65" r="150" fill="#7756dd" opacity=".12"><animate attributeName="opacity" values=".08;.2;.08" dur="6s" repeatCount="indefinite"/></circle>
-<g transform="translate(818 156)" fill="none" stroke="url(#accent)">
-<circle r="105" opacity=".25"/><circle r="82" stroke-dasharray="3 9" opacity=".6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/></circle>
-<ellipse rx="110" ry="36" transform="rotate(-28)" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="24s" repeatCount="indefinite"/></ellipse>
-<circle r="53" fill="#151b32" stroke-width="2"/><text y="12" text-anchor="middle" fill="#e5e7ff" stroke="none" font-family="monospace" font-size="37" font-weight="bold">RB</text>
-<circle r="5" fill="#68ebce" stroke="none"><animateMotion dur="8s" repeatCount="indefinite" path="M105 0 A105 105 0 1 1 -105 0 A105 105 0 1 1 105 0"/></circle></g>
-<g font-family="Segoe UI,Arial,sans-serif"><rect x="55" y="43" width="143" height="28" rx="14" fill="#143b37" stroke="#55e6c1" stroke-opacity=".5"/><circle cx="71" cy="57" r="4" fill="#55e6c1"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle><text x="83" y="62" font-size="12" font-weight="bold" fill="#a6f5df">OPEN TO WORK</text>
-<text x="55" y="124" font-size="23" fill="#b8c3dd">Hello, I'm</text>
-<text x="52" y="188" font-size="57" font-weight="bold" fill="url(#accent)">Raju Bailpattar</text>
-<text x="55" y="229" font-size="23" font-weight="600" fill="#f0f2ff">Java Full Stack Developer</text>
-<text x="55" y="263" font-size="16" fill="#b7c1d9">Software Engineer · AI &amp; Data Science Graduate</text>
-</g><rect x="0" y="315" width="1000" height="5" fill="url(#accent)"><animate attributeName="opacity" values=".5;1;.5" dur="4s" repeatCount="indefinite"/></rect></g></svg>
+<g clip-path="url(#clip)">
+  <rect width="1100" height="340" fill="url(#bg)"/>
+  <rect width="1100" height="340" fill="url(#grid)"/>
+  <circle cx="900" cy="145" r="260" fill="url(#glow)"/>
+  <circle cx="1030" cy="5" r="150" fill="#6A4BCE" opacity=".10"/>
+  <g fill="none" stroke="url(#edge)" opacity=".35">
+    <path d="M670 280C780 180 730 78 850 60S1010 120 1100 35" stroke-width="2"/>
+    <path d="M690 315C810 205 765 105 880 90S1030 150 1115 65" stroke-width="1.2" stroke-dasharray="5 9"/>
+    <path d="M740 330C850 230 820 150 920 135S1055 180 1120 110" stroke-width="1" opacity=".7"/>
+  </g>
+  <g transform="translate(905 165)">
+    <circle r="112" fill="none" stroke="#8E9AFF" stroke-opacity=".18" stroke-width="1.5"/>
+    <circle r="88" fill="none" stroke="#8E9AFF" stroke-opacity=".25" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite"/>
+    </circle>
+    <ellipse rx="122" ry="43" fill="none" stroke="url(#edge)" stroke-width="1.6" transform="rotate(-31)">
+      <animateTransform attributeName="transform" type="rotate" from="-31" to="329" dur="28s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="105" ry="34" fill="none" stroke="#55E6C1" stroke-opacity=".55" stroke-width="1" transform="rotate(55)"/>
+    <circle r="57" fill="#111A35" stroke="url(#edge)" stroke-width="2"/>
+    <text y="13" text-anchor="middle" fill="#F3F4FF" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700">RB</text>
+    <circle cx="0" cy="-122" r="5" fill="#55E6C1"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="121" cy="30" r="4" fill="#D98CF5"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="58" y="42" width="250" height="32" rx="16" fill="#123B38" stroke="#54E6C1" stroke-opacity=".65"/>
+    <circle cx="77" cy="58" r="4.5" fill="#54E6C1"><animate attributeName="opacity" values="1;.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+    <text x="91" y="63" fill="#B8F7E7" font-size="12" font-weight="700" letter-spacing="1.2">JAVA FULL STACK DEVELOPER</text>
+    <text x="58" y="119" fill="#B9C5E2" font-size="20" letter-spacing="2">HELLO, I'M</text>
+    <text x="54" y="183" fill="url(#title)" font-size="57" font-weight="800" letter-spacing="-.8">Raju Bailpattar</text>
+    <text x="60" y="224" fill="#F4F5FF" font-size="23" font-weight="600">Building useful software, one solution at a time.</text>
+    <text x="60" y="264" fill="#AAB8D5" font-size="17">Java 21  ·  Spring Boot  ·  REST APIs  ·  MySQL</text>
+    <text x="60" y="300" fill="#7FEBD0" font-size="13" letter-spacing="2">AI &amp; DATA SCIENCE GRADUATE  •  OPEN TO OPPORTUNITIES</text>
+  </g>
+  <path d="M0 334H1100" stroke="url(#edge)" stroke-width="6">
+    <animate attributeName="opacity" values=".55;1;.55" dur="4s" repeatCount="indefinite"/>
+  </path>
+</g>
+</svg>
