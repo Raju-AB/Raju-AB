@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="205" viewBox="0 0 1100 205" role="img" aria-label="Engineering activity — code, learn, build, improve">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182F"/><stop offset="1" stop-color="#20183B"/></linearGradient><linearGradient id="wave"><stop stop-color="#4DE6C4"/><stop offset=".5" stop-color="#8F9BFF"/><stop offset="1" stop-color="#E78BD8"/></linearGradient></defs>
+<rect width="1100" height="205" rx="20" fill="url(#bg)" stroke="#58678C" stroke-opacity=".5"/>
+<text x="36" y="48" fill="#B1A8FF" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="800">ENGINEERING ACTIVITY</text>
+<text x="36" y="85" fill="#F3F5FF" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="800">Curiosity keeps the progress moving.</text>
+<text x="38" y="117" fill="#AAB8D5" font-family="Segoe UI,Arial,sans-serif" font-size="14">Backend development • Problem solving • Learning new technologies</text>
+<g transform="translate(38 157)" fill="none" stroke="url(#wave)" stroke-width="2.8" stroke-linecap="round">
+ <path d="M0 0 C25 -22 45 22 70 0 S115 -22 140 0 S185 22 210 0 S255 -22 280 0 S325 22 350 0 S395 -22 420 0 S465 22 490 0 S535 -22 560 0 S605 22 630 0 S675 -22 700 0 S745 22 770 0 S815 -22 840 0 S885 22 910 0 S955 -22 980 0">
+ <animate attributeName="stroke-dasharray" values="0 1900;1900 0;0 1900" dur="9s" repeatCount="indefinite"/></path>
+</g>
+<circle cx="1030" cy="45" r="6" fill="#4DE6C4"><animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
