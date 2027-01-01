@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Raju Bailpattar — Java Full Stack Developer">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B18"/><stop offset=".52" stop-color="#131D3A"/><stop offset="1" stop-color="#27163F"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#40F0C5"/><stop offset=".52" stop-color="#858BFF"/><stop offset="1" stop-color="#ED83D5"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#725BEB" stop-opacity=".3"/><stop offset="1" stop-color="#725BEB" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A5B4FC" stroke-opacity=".09"/></pattern>
+ <clipPath id="clip"><rect width="1200" height="360" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grid)"/>
+ <circle cx="955" cy="150" r="300" fill="url(#halo)"><animate attributeName="r" values="260;315;260" dur="8s" repeatCount="indefinite"/></circle>
+ <g fill="none" stroke="url(#neon)" opacity=".28">
+  <path d="M600 330C760 170 720 55 890 48S1080 200 1200 10" stroke-width="2"/>
+  <path d="M650 350C810 205 780 95 940 90S1100 230 1210 55" stroke-dasharray="5 10"/>
+  <path d="M735 360C860 245 865 145 1000 140S1130 260 1220 110" stroke-width="1"/>
+ </g>
+ <g transform="translate(960 172)">
+  <circle r="128" fill="none" stroke="#8E9AFF" stroke-opacity=".18"/>
+  <circle r="102" fill="none" stroke="#8E9AFF" stroke-opacity=".32" stroke-dasharray="3 10"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite"/></circle>
+  <ellipse rx="142" ry="50" fill="none" stroke="url(#neon)" stroke-width="2" transform="rotate(-28)"><animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="24s" repeatCount="indefinite"/></ellipse>
+  <ellipse rx="118" ry="37" fill="none" stroke="#5DEBD0" stroke-opacity=".55" transform="rotate(58)"/>
+  <circle r="62" fill="#111A34" stroke="url(#neon)" stroke-width="2"/>
+  <text y="15" fill="#F5F5FF" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="800" text-anchor="middle">RB</text>
+  <circle cx="0" cy="-142" r="6" fill="#45F0C5"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cx="141" cy="37" r="5" fill="#E783DB"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+ </g>
+ <g font-family="Segoe UI,Arial,sans-serif">
+  <rect x="66" y="48" width="258" height="34" rx="17" fill="#123A38" stroke="#40F0C5" stroke-opacity=".7"/>
+  <circle cx="87" cy="65" r="5" fill="#40F0C5"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="105" y="70" fill="#B7F9E9" font-size="13" font-weight="700" letter-spacing="1.6">JAVA FULL STACK DEVELOPER</text>
+  <text x="66" y="136" fill="#B7C5E4" font-size="21" letter-spacing="3">HELLO, I'M</text>
+  <text x="61" y="204" fill="url(#neon)" font-size="65" font-weight="800">Raju Bailpattar</text>
+  <text x="68" y="248" fill="#F5F6FF" font-size="23" font-weight="600">Turning ideas into reliable software.</text>
+  <text x="68" y="286" fill="#B4C0DA" font-size="17">Java 21  •  Spring Boot  •  REST APIs  •  MySQL</text>
+  <text x="68" y="324" fill="#71EFD2" font-size="13" letter-spacing="2">B.E. AI &amp; DATA SCIENCE  |  OPEN TO OPPORTUNITIES</text>
+ </g>
+ <path d="M0 354H1200" stroke="url(#neon)" stroke-width="6"><animate attributeName="opacity" values=".45;1;.45" dur="3.5s" repeatCount="indefinite"/></path>
+</g></svg>
