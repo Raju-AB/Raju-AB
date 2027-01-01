@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="240" viewBox="0 0 540 240" role="img" aria-label="Bibliotech project">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111A32"/><stop offset="1" stop-color="#24183F"/></linearGradient><linearGradient id="ac"><stop stop-color="#E78BD8"/><stop offset="1" stop-color="#A18FFF"/></linearGradient></defs>
+<rect width="540" height="240" rx="19" fill="url(#bg)" stroke="#E78BD8" stroke-opacity=".55"/>
+<rect x="0" y="0" width="7" height="240" rx="3" fill="url(#ac)"/>
+<circle cx="493" cy="44" r="45" fill="#E78BD8" opacity=".08"><animate attributeName="r" values="34;55;34" dur="5s" repeatCount="indefinite"/></circle>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="28" y="38" fill="#E78BD8" font-size="12" font-weight="800" letter-spacing="1.5">03 / LIBRARY MANAGEMENT</text>
+ <text x="28" y="75" fill="#F5F5FF" font-size="23" font-weight="800">Bibliotech</text>
+ <text x="28" y="111" fill="#C2CBE0" font-size="14">Manage books, borrowing, returns,</text>
+ <text x="28" y="133" fill="#C2CBE0" font-size="14">role access and email notifications.</text>
+ <rect x="28" y="158" width="484" height="1" fill="#69779C" opacity=".5"/>
+ <text x="28" y="184" fill="#9FAED0" font-size="11" font-weight="700">TECHNOLOGIES</text>
+ <text x="28" y="208" fill="#F1F3FF" font-size="13" font-weight="600">Spring Boot · Spring Data JPA · MySQL</text>
+ <text x="508" y="229" fill="#E78BD8" text-anchor="end" font-size="10" font-weight="700">VIEW PROJECT ↗</text>
+</g>
+<path d="M28 228H180" stroke="#E78BD8" stroke-width="2"><animate attributeName="stroke-dasharray" values="0 160;160 0" dur="4s" repeatCount="indefinite"/></path>
+</svg>
